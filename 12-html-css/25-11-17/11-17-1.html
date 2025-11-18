@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>HTML/CSS Example</title>
+        <style>
+            .bg-gray{
+                background-color:darkgray;
+            }
+
+            #list > li:nth-child(3n+2) { color: red; }
+            #list > li:first-child { background-color: yellowgreen; }
+            #list > li:nth-child(1) { font-weigth: bold; }
+        </style>
+    </head>
+
+    <body>
+
+        <h1>천하대학교 웹학과 성적</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>이름</th>
+                    <th>MTML</th>
+                    <th>CSS</th>
+                    <th>JavaScript</th>
+                    <th>jQuery</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>김철수</td>
+                    <td>A</td>
+                    <td>B</td>
+                    <td>C</td>
+                    <td>D</td>
+                </tr>
+                <tr>
+                    <td>박영희</td>
+                    <td>B</td>
+                    <td>C</td>
+                    <td>D</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>홍길동</td>
+                    <td>A</td>
+                    <td>B</td>
+                    <td>C</td>
+                    <td>D</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </body>
+</html>

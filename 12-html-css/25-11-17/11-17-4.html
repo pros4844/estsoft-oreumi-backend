@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS</title>
+    <style>
+        #box {
+            width: 600px;
+            background: yellowgreen;
+            margin: 0 auto;
+            padding: 20px; 
+            box-sizing: border-box;
+            border: 2px solid black;
+        }
+
+        #box > div {
+            width: 400px;
+            background: yellow;
+            margin: 0 auto;
+            padding: 20px; 
+            box-sizing: border-box;
+            border: 2px solid black;
+        }
+
+        #box > div > div {
+            width: 200px;
+            height: 200px;
+            background: hotpink;
+            margin: 0 auto;
+            box-sizing: border-box;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body class="dark">
+
+    <div id="box">
+        <div>
+            <div></div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>HTML/CSS Example</title>
+        <lunk rel="stylesheet" href="http://moozi.github.io/css/reset.css">
+        <style>
+        #outer {
+            width: 680px;
+            margin: 40px auto;
+            border: 2px solid #333;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        #inner-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        #box1 { background: pink; }
+        #box2 { background: yellowgreen; }
+        #box3 { background: gold; }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="outer">
+
+       <div id="inner-container">
+            <div id="box1" class="box">Pink</div>
+            <div id="box2" class="box">Yellowgreen</div>
+            <div id="box3" class="box">Gold</div>
+        </div>
+
+    </div>
+
+</body>
+</html>

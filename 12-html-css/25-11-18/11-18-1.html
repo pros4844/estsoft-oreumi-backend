@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+         <meta charset="UTF-8">
+        <title>HTML/CSS Example</title>
+        <lunk rel="stylesheet" href="http://moozi.github.io/css/reset.css">
+        <style>
+          
+        /* 외부 박스 */
+        #outer {
+            width: 800px;     
+            height: 400px;
+            background: #efe;
+            border: 3px solid green;
+            margin: 30px auto;
+            position: relative;         
+            padding: 10px;              
+            box-sizing: border-box;
+        }
+
+        .inner-box {
+            width: 200px;
+            height: 100px;
+            background: #fee;
+            border: 3px solid red;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        #box1 { top: 10px; left: 10px; }
+        #box2 { top: 10px; right: 10px; }
+        #box3 { 
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        #box4 { bottom: 10px; left: 10px; }
+        #box5 { bottom: 10px; right: 10px; }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="outer">
+
+        <div id="box1" class="inner-box">BOX #1</div>
+        <div id="box2" class="inner-box">BOX #2</div>
+        <div id="box3" class="inner-box">BOX #3</div>
+        <div id="box4" class="inner-box">BOX #4</div>
+        <div id="box5" class="inner-box">BOX #5</div>
+
+    </div>
+
+</body>
+</html>
